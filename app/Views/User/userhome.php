@@ -68,8 +68,12 @@
                 <a class="nav-link" href="userqueryform"><i class="fa fa-question-circle"></i> Query</a>
               </li>
               <li class="nav-item">
+                  <a class="nav-link" href="contact"><i class="fa fa-phone" aria-hidden="true"></i>Contact Us</a>
+                </li>
+              <li class="nav-item">
                 <a class="nav-link" href="logout"><i class="fa fa-sign-out"></i> Logout</a>
               </li>
+             
             </ul>
           </div>
         </nav>
@@ -102,6 +106,7 @@
               </div>
             </div>
           </div>
+          
           <div class="carousel-item ">
             <div class="container ">
               <div class="row">
@@ -144,6 +149,7 @@
                     <img src="<?php echo base_url('user_ui/images/slider-img.png');?>" alt="">
                   </div>
                 </div>
+               
               </div>
             </div>
           </div>
@@ -444,7 +450,7 @@
               <a href="">
                 <i class="fa fa-envelope" aria-hidden="true"></i>
                 <span>
-                  saurabhwakchaure1412@gmail.com
+                  akshaymalunjkar111@gmail.com
                 </span>
               </a>
             </div>

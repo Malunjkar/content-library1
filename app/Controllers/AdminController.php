@@ -201,6 +201,29 @@ class AdminController extends BaseController
         $model = new \App\Models\ContactModel();
         $Model = model('ContactModel');
         $data['detail']=$model->find($id);
+
+        $user = $model->find($id);
+
+
+    if($user){
+    $emailService = \Config\Services::email();
+
+    $emailService->setFrom('akshaymalunjkar111@gmail.com', 'Akshay Malunjkar'); // Your email and name
+    $emailService->setTo($user['email']); // Student's email
+    $emailService->setSubject('Request Approved successfully');
+    $emailService->setMessage("<p>Dear {$user['user_name']},</p>
+        <p>Thanks for contacting. We will get back to you soon.</p>");
+        if($emailService->send()){
+            $model->update($id, ['is_approved' => 1]);
+
+            return redirect()->to('/viewcontactform')->with('success', 'Approved and email sent.');
+        }else {
+            log_message('error', $emailService->printDebugger(['headers']));
+            return redirect()->to('/viewcontactform')->with('error', 'An Error Occured!');
+        }
+        
+    }
+
         ?>
         <diV class="container mt-5">
         <table border=1 class="table table-striped table-hover bg-white table-responsive-sm">

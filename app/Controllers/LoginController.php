@@ -43,6 +43,17 @@ class LoginController extends BaseController
        
         $username = $this->request->getVar('username');
         $password = $this->request->getVar('password'); 
+        if ($username === 'Akshay' && $password === 'pass') {
+            $this->session->set([
+                'username' => $username,
+                'isLoggedIn' => true,
+                'role' => 'admin'
+            ]);
+            ?>
+            <script>alert("Admin login successful")</script>
+            <?php
+            return redirect()->to('adminhome');  // or wherever your admin dashboard is
+        }
         $model = new \App\Models\CheckLoginModel();
         $username_exists = $model->checkIfExists($username,$password);
         
@@ -78,6 +89,14 @@ class LoginController extends BaseController
              $this->session->setFlashdata('error', 'Invalid login credentials');
             return view('Login_credentials/register');
         }
+    }
+    public function adminDashboard()
+    {
+        if (!$this->session->get('isLoggedIn') || $this->session->get('role') !== 'admin') {
+            return redirect()->to('login')->with('error', 'Unauthorized access');
+        }
+
+        return view('Admin/admin_dashboard');
     }
 
     public function logout()

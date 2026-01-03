@@ -524,7 +524,7 @@
               <a href="">
                 <i class="fa fa-envelope" aria-hidden="true"></i>
                 <span>
-                  saurabhwakchaure1412@gmail.com
+                  akshaymalunjkar111@gmail.com
                 </span>
               </a>
             </div>

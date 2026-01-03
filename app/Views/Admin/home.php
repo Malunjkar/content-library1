@@ -87,7 +87,7 @@
             <a href="">
               <i class="fa fa-envelope" aria-hidden="true"></i>
               <span>
-                Email : saurabhwakchaure1412@gmail.com
+                Email : akshaymalunjkar111@gmail.com
               </span>
             </a>
           </div>
@@ -107,11 +107,13 @@
             </button>
 
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
-              <ul class="navbar-nav ">
-                <li class="nav-item ">
-                  <a class="nav-link" href="developer">Developer <span class="sr-only">(current)</span></a>
-                </li>
-               </ul>
+              
+               <ul class="navbar-nav">
+                <li>
+               <a href="login" class="home-button">
+                 <i class="fa fa-sign-out"></i> Logout
+              </a>
+              </li>
             </div>
           </nav>
         </div>
@@ -134,9 +136,7 @@
               We understand that maintaining the integrity and performance of your content library is crucial. 
               Our expert team is here to ensure your resources remain in top condition, providing seamless access and exceptional quality.
               </p>
-              <a href="developer">
-                Contact Us
-              </a>
+              
             </div>
           </div>
           <div class="col-md-6">
@@ -189,7 +189,7 @@
             Here you can manage all the content, users, and settings of the library efficiently. 
             This guide provides a brief overview of the main functions available to you as an admin.<br>
             <b style="color:lightblue; font-family:Helvetica Neue, Arial, sans-serif;">Key Features:</b><br>
-                <b style="color:red;">Content Management: <br></b><b>  ● Add content</b> pdf's.if admin want's to <b>Delete </b>pdf's content then he/she have to <b>visit database of mysql </b>then delete the pdf's using <b>id.(password of MySQL-saurabh1412)</b><br> 
+                <b style="color:red;">Content Management: <br></b><b>  ● Add content</b> pdf's.</b><br> 
                 ● Ensure that the library is up-to-date and organized.<br>
                 <b style="color:red;">User Management:</b><br>
                 ● Manage user accounts, including adding new users, updating user information, and handling user permissions.<br>
@@ -249,7 +249,7 @@
                       <i class="fa fa-envelope" aria-hidden="true"></i>
                     </div>
                     <p>
-                      saurabhwakchaure1412@gmail.com
+                      akshaymalunjkar111@gmail.com
                     </p>
                   </div>
                 </a>

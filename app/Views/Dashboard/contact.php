@@ -85,7 +85,7 @@
             <a href="">
               <i class="fa fa-envelope" aria-hidden="true"></i>
               <span>
-                saurabhwakchaure1412@gmail.com
+                content.library@oracle.com
               </span>
             </a>
           </div>
@@ -123,14 +123,7 @@
                 <li class="nav-item">
                   <a class="nav-link" href="about"> <i class="fa fa-info-circle" aria-hidden="true"></i>About</a>
                 </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="login">
-                    <i class="fa fa-user" aria-hidden="true"></i>
-                    <span>
-                      Login
-                    </span>
-                  </a>
-                </li>
+                
                 <form class="form-inline justify-content-center">
                   <button class="btn  my-2 my-sm-0 nav_search-btn" type="submit">
                     <i class="fa fa-search" aria-hidden="true"></i>
@@ -321,28 +314,28 @@
             <i style="color:lightblue;" class="fa fa-university college-icon"></i> For Colleges MOU
             </div>
             <div class="designer-text-content">
-            <i style="color:red;"class="fa fa-envelope email-icon"></i> uttam.deshmukh@sunstone.in
+            <i style="color:red;"class="fa fa-envelope email-icon"></i> uttam.deshmukh@sinhgad.edu
             </div>
             <div class="designer-text-content">
-            <i style="color:red; margin-left:10px;"class="fa fa-envelope email-icon"></i> moushumi.barman@sunstone.in
+            <i style="color:red; margin-left:10px;"class="fa fa-envelope email-icon"></i> sumit.barman@sinhgad.edu
             </div>
             <div class="designer-text" style="margin-right:90px">
             <i style="color:lightblue;" class="fa fa-microphone mike-icon"></i>  For Speakers
             </div>
             <div class="designer-text-content" style="margin-right:35px">
-            <i style="color:red;"class="fa fa-envelope email-icon"></i> ankita.shahi@sunstone.in
+            <i style="color:red;"class="fa fa-envelope email-icon"></i> ankita.shahi@sinhgad.edu
             </div>
             <div class="designer-text" style="margin-right:20px;">
             <i style="color:lightblue;" class="fa fa-user friends collaboration-icon"></i>  For Collaborations
             </div>
             <div class="designer-text-content" style="margin-right:55px">
-            <i style="color:red;"class="fa fa-envelope email-icon"></i> smita.jain@sunstone.in
+            <i style="color:red;"class="fa fa-envelope email-icon"></i> smita.jain@gmail.com
             </div>
             <div class="designer-text" style="margin-right:30px;">
             <i style="color:lightblue;" class="fa fa-link connect-icon"></i>  For Sponsorships
             </div>
             <div class="designer-text-content" style="margin-right:13px">
-            <i style="color:red;"class="fa fa-envelope email-icon"></i> connect@sunstoneconnect.in
+            <i style="color:red;"class="fa fa-envelope email-icon"></i> connect@sinhgadconnect.in
             </div>
             
         </div>
@@ -351,7 +344,7 @@
             <i style="color:lightblue;" class="fa fa-map-marker alt address-icon"></i> Address
             </div>
             <div class="designer-text-content" style="margin-left:120px;">
-            <i class="fa fa-arrow-right arrow-icon"></i> DY Patil Knowledge City Road Via Lohgaon, Airport Rd, Charholi Budruk, Pune, Maharashtra 412105
+            <i class="fa fa-arrow-right arrow-icon"></i> Sinhgad Institute of Management , Vadgaon Bk.
             </div>
             <div class="designer-text" style="margin-right:90px;" >
             <i style="color:lightblue;" class="fa fa-phone phone-icon"></i> Phone
@@ -369,7 +362,7 @@
             <i style="color:lightblue;" class="fa fa-question-circle queries-icon"></i> Queries
             </div>
             <div class="designer-text-content" style="margin-left:80px;">
-            <i style="color:red;"class="fa fa-envelope email-icon"></i> uttam.deshmukh@sunstone.in
+            <i style="color:red;"class="fa fa-envelope email-icon"></i> akshaymalunjkar111@gmail.com
             </div>
         </div>
         
@@ -492,7 +485,7 @@
     <div class="container">
       <p>
         &copy; <span id="displayYear"></span> All Rights Reserved By
-        <a href="https://html.design/">Free Html Templates</a>
+        <a href="https://html.design/">Oracle content library</a>
       </p>
     </div>
   </footer>

@@ -69,6 +69,8 @@ $routes->get('newui','NewUIController::newui');
 
 //admin
 $routes->get('adminhome','AdminController::home');
+$routes->get('adminhome', 'LoginController::adminDashboard');
+
 //cloudinfra
 $routes->get('addcloudinfrastructure','AdminController::addcloudinfrastructure');
 $routes->post('insertcloudinfrastructure','AdminController::insertcloudinfrastructure');
@@ -93,6 +95,8 @@ $routes->get('repair','AdminController::repair');
 $routes->get('viewcontactform','AdminController::viewcontactform');
 $routes->get('deleteContact/(:num)','AdminController::deleteContact/$1');
 $routes->get('printContact/(:num)','AdminController::printContact/$1');
+$routes->post('printContact/(:num)', 'AdminController::printContact/$1');
+
 //viewqueryform
 $routes->get('viewqueryform','AdminController::viewqueryform');
 $routes->get('deleteQuery/(:num)','AdminController::deleteQuery/$1');

@@ -157,7 +157,7 @@
             <a href="">
               <i class="fa fa-envelope" aria-hidden="true"></i>
               <span>
-                Email : saurabhwakchaure1412@gmail.com
+                Email : akshaymalunjkar111@gmail.com
               </span>
             </a>
           </div>
@@ -247,7 +247,7 @@
                       <i class="fa fa-envelope" aria-hidden="true"></i>
                     </div>
                     <p>
-                      saurabhwakchaure1412@gmail.com
+                      akshaymalunjkar111@gmail.com
                     </p>
                   </div>
                 </a>

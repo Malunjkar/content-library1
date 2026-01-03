@@ -149,7 +149,7 @@
             <a href="">
               <i class="fa fa-envelope" aria-hidden="true"></i>
               <span>
-                Email : saurabhwakchaure1412@gmail.com
+                Email : akshaymalunjkar111@gmail.com
               </span>
             </a>
           </div>
@@ -190,7 +190,16 @@
                       echo "<td>".$demo['service']."</td>";
                       echo "<td>".$demo['email']."</td>";
                       ?>
-                      <td><a href="printContact/<?= $demo['id']; ?>"><button type="button" class="btn btn-info" title="book">Approv</button></a></td>
+                      <td>
+                          <?php if ($demo['is_approved']): ?>
+                        <button type="button" class="btn btn-success" disabled>Approved</button>
+                          <?php else: ?>
+                          <a href="printContact/<?= $demo['id']; ?>">
+                        <button type="button" class="btn btn-info" title="book">Approve</button>
+                            </a>
+                        <?php endif; ?>
+                    </td>
+                      
                       <td><a href="deleteContact/<?= $demo['id']; ?>"><button type="button" class="btn btn-danger" title="book">Delete</button></a></td>
                      
                       <?php
@@ -246,7 +255,7 @@
                       <i class="fa fa-envelope" aria-hidden="true"></i>
                     </div>
                     <p>
-                      saurabhwakchaure1412@gmail.com
+                      akshaymalunjkar111@gmail.com
                     </p>
                   </div>
                 </a>

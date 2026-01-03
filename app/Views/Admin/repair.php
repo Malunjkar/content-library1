@@ -133,7 +133,7 @@
             <a href="">
               <i class="fa fa-envelope" aria-hidden="true"></i>
               <span>
-                Email : saurabhwakchaure1412@gmail.com
+                Email : akshaymalunjkar111@gmail.com
               </span>
             </a>
           </div>
@@ -153,6 +153,10 @@
         </a>
         <a href="viewsubscribe" class="home-button">
             <i class="fa fa-bell"></i> subscriber's
+        </a>
+        </a>
+        <a href="login" class="home-button">
+            <i class="fa fa-sign-out"></i> Logout
         </a>
     </div>
 
@@ -298,7 +302,7 @@
                       <i class="fa fa-envelope" aria-hidden="true"></i>
                     </div>
                     <p>
-                      saurabhwakchaure1412@gmail.com
+                      akshaymalunjkar111@gmail.com
                     </p>
                   </div>
                 </a>

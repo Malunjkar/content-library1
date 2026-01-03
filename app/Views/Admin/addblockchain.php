@@ -235,7 +235,7 @@
                       <i class="fa fa-phone" aria-hidden="true"></i>
                     </div>
                     <p>
-                      +91 9168916690
+                      +91 7744934616
                     </p>
                   </div>
                 </a>
@@ -247,7 +247,7 @@
                       <i class="fa fa-envelope" aria-hidden="true"></i>
                     </div>
                     <p>
-                      saurabhwakchaure1412@gmail.com
+                      akshaymalunjkar111@gmail.com
                     </p>
                   </div>
                 </a>

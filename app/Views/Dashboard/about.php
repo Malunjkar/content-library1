@@ -65,7 +65,7 @@
             <a href="">
               <i class="fa fa-envelope" aria-hidden="true"></i>
               <span>
-                saurabhwakchaure1412@gmail.com
+                content.library@oracle.com
               </span>
             </a>
           </div>
@@ -100,9 +100,7 @@
                 <li class="nav-item">
                   <a class="nav-link" href="home"><i class="fa fa-home" aria-hidden="true"></i> Home</a>
                 </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="contact"><i class="fa fa-phone" aria-hidden="true"></i>Contact Us</a>
-                </li>
+                
                 <li class="nav-item">
                   <a class="nav-link" href="login">
                     <i class="fa fa-user" aria-hidden="true"></i>
@@ -140,9 +138,7 @@
                     Oracle is the only technology provider with a complete suite of integrated cloud applications and a cloud infrastructure platform. 
                     </p>
                     <div class="btn-box">
-                      <a href="contact" class="btn1">
-                        Contact Us
-                      </a>
+                     
                     </div>
                   </div>
                 </div>
@@ -161,11 +157,7 @@
                     <p>
                     The Oracle Cloud offers all the services you need to migrate, build, and run your IT, from existing enterprise workloads to new cloud-native applications and data platforms.
                     </p>
-                    <div class="btn-box">
-                      <a href="contact" class="btn1">
-                        Contact Us
-                      </a>
-                    </div>
+                   
                   </div>
                 </div>
               </div>
@@ -183,11 +175,7 @@
                     <p>
                     Oracle Cloud Applications is built on top of our cloud infrastructure with front and back-office modules to support consistent processes and a single source of truth across the most critical business functions.
                     </p>
-                    <div class="btn-box">
-                      <a href="contact" class="btn1">
-                        Contact Us
-                      </a>
-                    </div>
+                    
                   </div>
                 </div>
               </div>
@@ -398,7 +386,9 @@
     <div class="container">
       <p>
         &copy; <span id="displayYear"></span> All Rights Reserved By
-        <a href="https://html.design/">Free Html Templates</a>
+        <a href="https://html.design/">Oracle content library
+          
+        </a>
       </p>
     </div>
   </footer>

@@ -15,7 +15,8 @@ class ContactModel extends Model
     protected $allowedFields    = ['user_name',
                                     'phone_no',
                                     'service',
-                                    'email'];
+                                    'email',
+                                    'is_approved'];
 
     protected bool $allowEmptyInserts = false;
     protected bool $updateOnlyChanged = true;

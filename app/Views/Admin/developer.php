@@ -93,7 +93,7 @@
             <a href="">
               <i class="fa fa-envelope" aria-hidden="true"></i>
               <span>
-                Email : saurabhwakchaure1412@gmail.com
+                Email : akshaymalunjkar111@gmail.com
               </span>
             </a>
           </div>
@@ -174,16 +174,16 @@
         <div class="col-lg-5 col-md-6">
           <div class="detail-box">
             <p>
-            <b>Saurabh Wakchaure , Master's in Computer Application</b><br>
-            Saurabh, a skilled software developer with a Degree Master's in Computer Application from Ajeenkya D Y Patil University,Pune.<br>
+            <b>Akshay Malunjkar , Master's in Computer Application</b><br>
+            Akshay, a skilled software developer with a Degree Master's in Computer Application from Sinhgad Institute of management,Pune.<br>
             He is specializes in Full Stack Developer and creating innovative and efficient solutions. <br>
-            With a strong foundation in c language, c++ language, java language, PHP with codeignitor framework, MYSQL database, PostgreSQL database.<br>
-            Saurabh is dedicated to delivering high-quality projects that meet client needs and exceed expectations. </p>
+            With a strong foundation in java language, PHP with codeignitor framework, MYSQL database, PostgreSQL database.<br>
+            Akshay is dedicated to delivering high-quality projects that meet client needs and exceed expectations. </p>
           </div>
         </div>
         <div class="col-lg-7 col-md-6">
           <div class="img-box">
-            <img src="<?php echo base_url('admin_ui/images/aboutphoto.jpeg');?>" style="height:380px" alt="">
+            <img src="<?php echo base_url('admin_ui/images/Aksh.jpg');?>" style="height:380px" alt="">
           </div>
         </div>
       </div>
@@ -210,12 +210,12 @@
             <div class="box">
               <div class="client_id">
                 <div class="img-box">
-                  <img src="<?php echo base_url('admin_ui/images/teamsaurabh.jpeg');?>" alt="">
+                  <img src="<?php echo base_url('admin_ui/images/Aksh.jpg');?>" alt="">
                 </div>
                 <div class="client_detail">
                   <div class="client_info">
                     <h6>
-                      Saurabh Wakchaure
+                      Akshay Malunjkar
                     </h6>
                     <i class="fa fa-star" aria-hidden="true"></i>
                     <i class="fa fa-star" aria-hidden="true"></i>
@@ -229,8 +229,8 @@
               <div class="client_text">
                 <p>
                   <h4>Project Head</h4><br>
-                  Student at Ajeenkya D Y Patil University,Pune<br>
-                  Java Developer intern at Xenosis IT Solution's and in a driversales as a Techintern.
+                  Student at Sinhgad Institute of Management,Pune<br>
+                  Java Developer intern Alfido Tech.
                 </p>
               </div>
             </div>
@@ -453,7 +453,7 @@
                       <i class="fa fa-envelope" aria-hidden="true"></i>
                     </div>
                     <p>
-                      saurabhwakchaure1412@gmail.com
+                      akshaymalunjkar111@gmail.com
                     </p>
                   </div>
                 </a>
